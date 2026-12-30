@@ -1,0 +1,32 @@
+---
+import '../styles/global.css';
+import { asset } from '../lib/site';
+const title = 'Urban Studio — Barbería en Quilpué';
+const description = 'Urban Studio, barbería en el centro de Quilpué. Cortes clásicos, fade, barba y diseño. Consulta servicios, precios y cómo llegar. Atención solo con agenda.';
+const canonical = Astro.site ? new URL(import.meta.env.BASE_URL, Astro.site) : undefined;
+---
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090b10" />
+  <meta name="description" content={description} />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:locale" content="es_CL" />
+  {canonical && <link rel="canonical" href={canonical} />}
+  {canonical && <meta property="og:url" content={canonical} />}
+  {canonical && <meta property="og:image" content={new URL(asset('creative-3.webp'), canonical)} />}
+  <title>{title}</title>
+  <link rel="icon" href={asset('logo.webp')} />
+</head>
+<body>
+  <a class="skip" href="#main">Ir al contenido</a>
+  <slot />
+  <script>
+    import '../scripts/site';
+  </script>
+</body>
+</html>

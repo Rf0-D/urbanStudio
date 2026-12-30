@@ -1,0 +1,18 @@
+---
+import { asset, whatsapp } from '../lib/site';
+---
+<section id="inicio" class="hero shell">
+ <div class="hero-content">
+  <p class="eyebrow"><span></span> BARBERÍA EN QUILPUÉ</p>
+  <h1>TU ESTILO.<br>TU <span class="brush">identidad.</span></h1>
+  <p class="hero-copy">Cortes clásicos, modernos y a tu estilo. Encuentra una barbería donde la creatividad y la precisión se encuentran.</p>
+  <div class="actions"><a class="btn" href={whatsapp("Hola Urban Studio, quiero consultar por una hora.")} target="_blank" rel="noopener">Agendar por WhatsApp</a><a class="btn btn-outline" href="#precios">Ver precios</a></div>
+  <div class="hero-note"><span class="dot"></span> Atención solo con agenda <span class="note-separator"></span> Centro de Quilpué</div>
+ </div>
+ <div class="hero-visual" aria-label="Trabajos de Urban Studio">
+  <div class="hero-main"><img src={asset("creative-3.webp")} alt="Corte moderno con diseño rapado y color cian" fetchpriority="high" width="310" height="415"></div>
+  <div class="hero-side"><img src={asset("creative-2.webp")} alt="Corte con coloración roja y naranja" width="309" height="415"><img src={asset("fade-2.webp")} alt="Corte degradado realizado en Urban Studio" width="309" height="315"></div>
+  <div class="hero-label">URBAN<br><span>STUDIO.</span></div>
+ </div>
+</section>
+<div class="strip"><div class="shell strip-inner"><span>CLÁSICOS</span><i></i><span>FADE</span><i></i><span>BARBA</span><i></i><span>DISEÑOS</span><i></i><span>TU ESTILO</span></div></div>

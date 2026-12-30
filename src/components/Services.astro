@@ -1,0 +1,22 @@
+---
+import { services } from '../data/studio';
+import { asset, whatsapp } from '../lib/site';
+---
+<section id="servicios" class="section shell">
+  <div class="section-head">
+    <div><p class="eyebrow">HECHO A TU MEDIDA</p><h2>ENCUENTRA TU <span class="accent">ESTILO.</span></h2></div>
+    <p>Elige el servicio que buscas y consulta la disponibilidad directamente con Urban Studio.</p>
+  </div>
+  <div class="service-grid">
+    {services.map(service => (
+      <article class:list={['service', { 'no-photo': !('image' in service) }]}>
+        {'image' in service && <img src={asset(service.image)} alt={service.alt} loading="lazy" />}
+        <div class="service-body">
+          {!('image' in service) && <span class="service-mark" aria-hidden="true">✦</span>}
+          <h3>{service.name}</h3><p>{service.description}</p>
+          <a href={whatsapp('Hola Urban Studio, quiero consultar disponibilidad para ' + service.name + '.')} target="_blank" rel="noopener">Consultar</a>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>

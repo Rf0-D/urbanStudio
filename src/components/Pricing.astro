@@ -1,0 +1,25 @@
+---
+import { normalPrices, firstCut } from '../data/studio';
+import { formatPrice, whatsapp } from '../lib/site';
+---
+<section id="precios" class="section pricing-section">
+  <div class="shell">
+    <div class="section-head">
+      <div><p class="eyebrow">SERVICIOS Y TARIFAS</p><h2>ELIGE TU <span class="accent">CORTE.</span></h2></div>
+      <p>Valores en pesos chilenos, según la información de Urban Studio. Consulta su vigencia y disponibilidad al agendar.</p>
+    </div>
+    <div class:list={['pricing-grid', { 'pricing-single': !firstCut.active }]}>
+      <div class="price-panel">
+        <div class="price-head"><h3>Precio normal</h3></div>
+        {normalPrices.map(price => <div class="price-row"><div>{price.name}</div><strong>{formatPrice(price.amount)}</strong></div>)}
+        <a class="btn btn-outline" href={whatsapp()} target="_blank" rel="noopener">Consultar disponibilidad</a>
+      </div>
+      {firstCut.active && <div class="promo"><div class="promo-inner">
+        <p class="eyebrow">{firstCut.availability.toUpperCase()}</p>
+        <h3 class="brush">Primer corte</h3>
+        {firstCut.prices.map(price => <div class="promo-row"><span>{price.name}</span><strong>{formatPrice(price.amount)}</strong></div>)}
+        <a class="btn" href={whatsapp('Hola Urban Studio, quiero consultar por la promoción de primer corte.')} target="_blank" rel="noopener">Consultar promo</a>
+      </div></div>}
+    </div>
+  </div>
+</section>

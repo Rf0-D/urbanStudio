@@ -1,0 +1,13 @@
+---
+import { asset, mapUrl } from '../lib/site';
+import { studio } from '../data/studio';
+---
+<section id="ubicacion" class="section location-section"><div class="shell">
+ <div class="section-head"><div><p class="eyebrow">TE ESPERAMOS EN QUILPUÉ</p><h2>¿CÓMO <span class="brush">llegar?</span></h2></div><p>Estamos en pleno centro de Quilpué, cerca de la estación y del Mall Plaza del Sol.</p></div>
+ <div class="location-grid">
+  <div class="location-info"><span class="location-icon" aria-hidden="true">⌖</span><h3>{studio.street}</h3><p>{studio.floor} · {studio.city}, {studio.region}, {studio.country}</p><p>{studio.landmarks}</p><a class="btn" href={mapUrl} target="_blank" rel="noopener">Abrir en Google Maps</a><div class="transport"><span>Metro</span><div><b>Estación Quilpué</b><p>A minutos del local, según la referencia facilitada.</p></div></div></div>
+  <a class="map-preview" href={mapUrl} target="_blank" rel="noopener" aria-label="Abrir ubicación en Google Maps"><img src={asset("map.webp")} loading="lazy" alt="Mapa de referencia del sector centro de Quilpué, cerca de la estación y Mall Plaza del Sol"><div class="map-caption">Mapa de referencia · Abrir Google Maps</div></a>
+ </div>
+ <h3 class="guide-title">RECONOCE LA ENTRADA</h3>
+ <div class="guide-grid"><figure><img src={asset("street.webp")} alt="Vista de la esquina y edificio donde Urban Studio indica la entrada y el segundo piso" loading="lazy"><figcaption><b>1. Ubica el edificio</b><span>Cerca de Claudio Vicuña con Andrés Bello, frente al sector indicado en la foto.</span></figcaption></figure><figure><img src={asset("entrance.webp")} alt="Entrada señalada con un círculo entre los locales comerciales" loading="lazy"><figcaption><b>2. Busca la entrada</b><span>Ingresa por el acceso destacado y sube al segundo piso.</span></figcaption></figure></div>
+</div></section>

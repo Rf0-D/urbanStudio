@@ -1,0 +1,10 @@
+---
+import { asset } from '../lib/site';
+import { studio } from '../data/studio';
+---
+<header class="site-header">
+ <div class="shell header-inner"><a class="logo" href="#inicio" aria-label="Urban Studio, inicio"><img src={asset("logo.webp")} alt="Urban Studio" width="196" height="153"></a>
+ <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+ <nav id="nav" aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#precios">Precios</a><a href="#galeria">Galería</a><a href="#ubicacion">Cómo llegar</a></nav>
+ <a class="header-instagram" href={studio.instagram} target="_blank" rel="noopener" aria-label="Instagram de Urban Studio" title="Instagram de Urban Studio"><span class="instagram-icon" aria-hidden="true"><span class="instagram-lens"></span><span class="instagram-dot"></span></span></a></div>
+</header>

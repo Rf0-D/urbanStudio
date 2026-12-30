@@ -1,0 +1,5 @@
+---
+import { asset, whatsapp } from '../lib/site';
+import { studio } from '../data/studio';
+---
+<footer class="shell footer"><a class="logo" href="#inicio"><img src={asset("logo.webp")} alt="Urban Studio" width="196" height="153"></a><p>{studio.street}, {studio.floor.toLowerCase()} · {studio.city}</p><div><a href={whatsapp("")} target="_blank" rel="noopener">{studio.phoneDisplay}</a><a href={studio.instagram} target="_blank" rel="noopener">Instagram</a></div></footer>
